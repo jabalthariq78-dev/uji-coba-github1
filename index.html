@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT LATIHAN SOAL PJOK Kelas IX - SMP Hang Tuah 1 Surabaya</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        hangtuah: {
+                            navy: '#0A2540',
+                            blue: '#0284C7',
+                            light: '#E0F2FE',
+                            orange: '#F97316',
+                            gold: '#F59E0B',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar & print styles */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            .print-shadow-none {
+                box-shadow: none !important;
+                border: 1px solid #cbd5e1 !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col antialiased selection:bg-sky-200 selection:text-sky-900">
+
+    <!-- ==================== HEADER RESMI YAYASAN HANG TUAH CABANG SURABAYA ==================== -->
+    <header class="bg-gradient-to-r from-[#0A2540] via-[#0F3863] to-[#0284C7] text-white shadow-lg sticky top-0 z-30 border-b-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Logo & Judul -->
+            <div class="flex items-center gap-3">
+                <!-- Logo SVG Yayasan Hang Tuah -->
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white p-1 shadow-md flex-shrink-0 flex items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="56" r="52" fill="#1e293b" stroke="#f97316" stroke-width="3"/>
+                        <circle cx="60" cy="56" r="39" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+                        <path d="M60 22 C54 22 50 26 50 31 C50 35 53 38 57 39 L57 78 C47 77 40 71 38 64 L33 66 C36 77 46 84 60 85 C74 84 84 77 87 66 L82 64 C80 71 73 77 63 78 L63 39 C67 38 70 35 70 31 C70 26 66 22 60 22 Z" fill="#f97316" stroke="#7c2d12" stroke-width="1.5"/>
+                        <rect x="46" y="40" width="28" height="5" rx="2.5" fill="#f97316" stroke="#7c2d12" stroke-width="1.2"/>
+                        <path d="M27 45 C38 41 50 43 60 49 C70 43 82 41 93 45 L93 74 C82 70 70 72 60 77 C50 72 38 70 27 74 Z" fill="#ffffff" stroke="#1e293b" stroke-width="2.5" stroke-linejoin="round"/>
+                        <line x1="60" y1="49" x2="60" y2="77" stroke="#1e293b" stroke-width="2"/>
+                        <path d="M34 52 Q45 50 54 53 M34 58 Q45 56 54 59 M34 64 Q45 62 54 65" stroke="#f97316" stroke-width="2" stroke-linecap="round" fill="none"/>
+                        <path d="M66 53 Q75 50 86 52 M66 59 Q75 56 86 58 M66 65 Q75 62 86 64" stroke="#f97316" stroke-width="2" stroke-linecap="round" fill="none"/>
+                        <circle cx="60" cy="60" r="7" fill="#fef08a" stroke="#1e293b" stroke-width="1.5"/>
+                        <circle cx="60" cy="60" r="3" fill="#eab308"/>
+                        <path d="M18 92 Q60 108 102 92 L98 102 Q60 116 22 102 Z" fill="#dc2626" stroke="#1e293b" stroke-width="1.5"/>
+                        <path d="M20 98 Q60 113 100 98 L98 104 Q60 118 22 104 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="text-[10px] sm:text-xs font-bold tracking-wider uppercase bg-amber-500/20 text-amber-300 border border-amber-400/40 px-2 py-0.5 rounded-full">
+                            SMP Hang Tuah 1 Surabaya
+                        </span>
+                        <span class="hidden sm:inline-block text-xs text-sky-200 font-medium">TP. 2026/2027</span>
+                    </div>
+                    <h1 class="text-sm sm:text-lg font-extrabold tracking-tight leading-tight mt-0.5">
+                        LATIHAN SOAL PJOK
+                    </h1>
+                    <p class="text-xs text-sky-100 font-medium">Pendidikan Jasmani (PJOK) • Kelas IX</p>
+                </div>
+            </div>
+
+            <!-- Info Timer / Status -->
+            <div id="headerExamStatus" class="hidden items-center gap-3">
+                <div class="hidden md:block text-right">
+                    <div id="headerStudentName" class="text-xs font-bold text-white truncate max-w-[190px]">Nama Siswa</div>
+                    <div id="headerStudentClass" class="text-[11px] text-sky-200">Kelas IX • Absen -</div>
+                </div>
+                <div id="timerBox" class="flex items-center gap-2 bg-slate-900/70 border border-sky-400/40 px-3.5 py-2 rounded-xl shadow-inner">
+                    <svg class="w-5 h-5 text-amber-400 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <div>
+                        <div class="text-[10px] uppercase tracking-wider text-sky-200 leading-none">Sisa Waktu</div>
+                        <div id="timerDisplay" class="text-base sm:text-lg font-mono font-extrabold text-amber-300 leading-tight">60:00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTAINER ==================== -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+
+        <!-- ==================== 1. HALAMAN LOGIN / IDENTITAS SISWA ==================== -->
+        <section id="loginView" class="max-w-3xl mx-auto">
+            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="bg-sky-50 border-b border-sky-100 px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-sky-700">Yayasan Hang Tuah Cabang Surabaya</p>
+                        <h2 class="text-xl font-bold text-[#0A2540]">Identitas Peserta LATIHAN SOAL PJOK</h2>
+                        <p class="text-sm text-slate-600 mt-0.5">Lengkapi data diri Anda sebelum memulai LATSOL Pendidikan Jasmani Kelas IX.</p>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs font-semibold text-sky-800 bg-sky-100 px-3 py-2 rounded-xl self-start sm:self-auto">
+                        <svg class="w-4 h-4 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span>CBT Online</span>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-6">
+                    <form id="loginForm" class="space-y-5" novalidate>
+                        <div>
+                            <label for="studentName" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                Nama Lengkap Siswa <span class="text-rose-500">*</span>
+                            </label>
+                            <input type="text" id="studentName" placeholder="Contoh: Nadira Putri Ramadhani" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-4 focus:ring-sky-500/15 outline-none transition text-slate-800 font-medium placeholder:font-normal">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="studentClass" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                    Kelas <span class="text-rose-500">*</span>
+                                </label>
+                                <select id="studentClass"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-4 focus:ring-sky-500/15 outline-none transition text-slate-800 font-medium bg-white">
+                                    <option value="">-- Pilih Kelas IX --</option>
+                                    <option value="IX-A">Kelas IX-A</option>
+                                    <option value="IX-B">Kelas IX-B</option>
+                                    <option value="IX-C">Kelas IX-C</option>
+                                    <option value="IX-D">Kelas IX-D</option>
+                                    <option value="IX-E">Kelas IX-E</option>
+                                    <option value="IX-F">Kelas IX-F</option>
+                                    <option value="IX-G">Kelas IX-G</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="studentNumber" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                    Nomor Absen <span class="text-rose-500">*</span>
+                                </label>
+                                <input type="number" id="studentNumber" min="1" max="50" placeholder="Contoh: 18" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-4 focus:ring-sky-500/15 outline-none transition text-slate-800 font-medium placeholder:font-normal">
+                            </div>
+                        </div>
+
+                        <!-- Ringkasan Komposisi Soal -->
+                        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 space-y-3">
+                            <h3 class="text-sm font-bold text-[#0A2540] flex items-center gap-2">
+                                <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                                </svg>
+                                Petunjuk Khusus & Komposisi Soal (40 Nomor)
+                            </h3>
+                            <div class="grid grid-cols-3 gap-3 text-center">
+                                <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                    <div class="text-lg font-extrabold text-sky-700">40 Nomor</div>
+                                    <div class="text-xs text-slate-500 font-medium">5 Tipe Soal</div>
+                                </div>
+                                <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                    <div class="text-lg font-extrabold text-amber-600">60 Menit</div>
+                                    <div class="text-xs text-slate-500 font-medium">Alokasi Waktu</div>
+                                </div>
+                                <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                    <div class="text-lg font-extrabold text-emerald-600">75</div>
+                                    <div class="text-xs text-slate-500 font-medium">KKM Nilai</div>
+                                </div>
+                            </div>
+                            <ul class="text-xs sm:text-sm text-slate-600 space-y-1.5 pt-1">
+                                <li class="flex items-start gap-2">
+                                    <span class="font-bold text-sky-700 whitespace-nowrap">• Bag. I (No. 1–8):</span>
+                                    <span><strong>Pilihan Ganda</strong> (pilih satu jawaban paling tepat: A, B, C, atau D).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="font-bold text-sky-700 whitespace-nowrap">• Bag. II (No. 9–16):</span>
+                                    <span><strong>Pilihan Ganda Kompleks</strong> (pilih lebih dari satu jawaban yang benar).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="font-bold text-sky-700 whitespace-nowrap">• Bag. III (No. 17–24):</span>
+                                    <span><strong>Isian Singkat</strong> (ketik jawaban singkat secara tepat).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="font-bold text-sky-700 whitespace-nowrap">• Bag. IV (No. 25–32):</span>
+                                    <span><strong>Benar / Salah Berbasis Paragraf</strong> (4 pernyataan setiap nomor soal).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="font-bold text-sky-700 whitespace-nowrap">• Bag. V (No. 33–40):</span>
+                                    <span><strong>Menjodohkan</strong> (3 sub-soal pernyataan setiap nomor).</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Tombol Aksi -->
+                        <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
+                            <button type="button" onclick="openTeacherPinModal()"
+                                class="w-full sm:w-auto px-4 py-3 rounded-xl border border-slate-300 text-slate-600 hover:bg-slate-100 hover:text-slate-900 font-semibold text-sm transition flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/>
+                                </svg>
+                                Mode Sage
+                            </button>
+
+                            <button type="submit"
+                                class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#0A2540] to-[#0284C7] hover:from-[#0F3863] hover:to-[#0369A1] text-white font-bold text-base shadow-lg shadow-sky-900/20 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+                                <span>Mulai Sekarang</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 2. ANTARMUKA LATIHAN SOAL CBT ==================== -->
+        <section id="examView" class="hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+                <!-- Kolom Kiri: Area Soal Utama -->
+                <div class="lg:col-span-8 space-y-5">
+                    <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+                        <!-- Top Bar Kartu Soal -->
+                        <div class="bg-slate-50 border-b border-slate-200 px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span id="questionNumberBadge" class="inline-flex items-center justify-center px-3 py-1 rounded-lg bg-[#0A2540] text-white font-bold text-sm">
+                                    Soal No. 1
+                                </span>
+                                <span id="questionTypeBadge" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-sky-100 text-sky-800 font-semibold text-xs">
+                                    I. Pilihan Ganda
+                                </span>
+                            </div>
+                            <span id="questionInstructionHint" class="text-xs font-medium text-slate-500">
+                                Pilih 1 jawaban paling benar
+                            </span>
+                        </div>
+
+                        <!-- Konten Pertanyaan -->
+                        <div class="p-5 sm:p-7 space-y-5">
+                            <!-- Bacaan Paragraf (Untuk Bagian IV Benar/Salah Berbasis Paragraf) -->
+                            <div id="questionPassageBox" class="hidden bg-sky-50/80 border-l-4 border-sky-600 rounded-r-2xl p-4 sm:p-5 space-y-1.5">
+                                <div id="questionPassageTitle" class="text-xs font-extrabold uppercase tracking-wider text-sky-800"></div>
+                                <p id="questionPassageText" class="text-sm sm:text-base text-slate-700 leading-relaxed"></p>
+                            </div>
+
+                            <!-- Teks Soal -->
+                            <div id="questionText" class="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed">
+                                <!-- Diisi secara dinamis -->
+                            </div>
+
+                            <!-- Area Input Jawaban (Dinamis sesuai tipe soal) -->
+                            <div id="answerArea" class="space-y-3">
+                                <!-- Diisi secara dinamis -->
+                            </div>
+                        </div>
+
+                        <!-- Footer Navigasi Bawah Soal -->
+                        <div class="bg-slate-50 border-t border-slate-200 px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+                            <button type="button" id="btnPrev" onclick="prevQuestion()"
+                                class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed text-slate-700 font-semibold text-sm transition flex items-center gap-1.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                </svg>
+                                Sebelumnya
+                            </button>
+
+                            <button type="button" id="btnDoubt" onclick="toggleDoubt()"
+                                class="px-4 py-2.5 rounded-xl border border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-semibold text-sm transition flex items-center gap-2">
+                                <span id="doubtCheckboxIcon" class="w-4 h-4 rounded border border-amber-500 flex items-center justify-center bg-white"></span>
+                                Ragu-ragu
+                            </button>
+
+                            <button type="button" id="btnNext" onclick="nextQuestion()"
+                                class="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold text-sm shadow-sm transition flex items-center gap-1.5">
+                                Selanjutnya
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Navigasi Nomor Soal & Tombol Selesai -->
+                <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-24">
+                    <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-5">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-[#0A2540] text-sm uppercase tracking-wider">Navigasi Nomor Soal</h3>
+                            <span id="answeredCounter" class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">
+                                0 / 40 Terjawab
+                            </span>
+                        </div>
+
+                        <!-- Grid 40 Nomor -->
+                        <div id="questionNavGrid" class="grid grid-cols-8 sm:grid-cols-10 lg:grid-cols-8 gap-1.5 my-4">
+                            <!-- Tombol 1-40 di-render via JS -->
+                        </div>
+
+                        <!-- Legenda Warna -->
+                        <div class="grid grid-cols-2 gap-2 pt-3 border-t border-slate-100 text-xs text-slate-600">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-sky-600 ring-2 ring-sky-300 inline-block"></span>
+                                <span>Aktif</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block"></span>
+                                <span>Lengkap Dijawab</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-amber-400 inline-block"></span>
+                                <span>Ragu / Sebagian</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-slate-200 border border-slate-300 inline-block"></span>
+                                <span>Belum Dijawab</span>
+                            </div>
+                        </div>
+
+                        <!-- Tombol Selesai -->
+                        <div class="mt-5 pt-4 border-t border-slate-200">
+                            <button type="button" onclick="openFinishConfirmModal()"
+                                class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md shadow-emerald-900/15 transition flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Selesai & Kumpulkan 
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ==================== 3. HALAMAN HASIL & MODE GURU ==================== -->
+        <section id="resultView" class="hidden space-y-6">
+            <!-- Kartu Ringkasan Nilai -->
+            <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden print-shadow-none">
+                <div class="bg-gradient-to-r from-[#0A2540] to-[#0284C7] text-white px-6 py-5 flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                        <span id="resultModeBadge" class="inline-block text-xs font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full mb-1">
+                            Laporan Hasil LATIHAN SOAL PJOK
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold">Hasil LATIHAN SOAL PJOK Kelas IX</h2>
+                    </div>
+                    <div class="flex items-center gap-2 no-print">
+                        <button type="button" onclick="window.print()"
+                            class="px-4 py-2.5 rounded-xl bg-white text-[#0A2540] hover:bg-sky-50 font-bold text-sm shadow transition flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+                            </svg>
+                            Cetak / Simpan PDF
+                        </button>
+                        <button type="button" onclick="resetExam()"
+                            class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm shadow transition flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                            </svg>
+                            Kembali ke Awal
+                        </button>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8">
+                    <!-- Grid Identitas & Skor (Siswa) -->
+                    <div id="studentSummaryGrid" class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                        <div class="md:col-span-7 bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-2.5">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Data Peserta LATIHAN SOAL PJOK</h3>
+                            <div class="grid grid-cols-3 gap-2 text-sm">
+                                <span class="text-slate-500 font-medium">Nama Siswa</span>
+                                <span id="resName" class="col-span-2 font-bold text-slate-800">: -</span>
+
+                                <span class="text-slate-500 font-medium">Kelas / Absen</span>
+                                <span id="resClassAbsen" class="col-span-2 font-bold text-slate-800">: -</span>
+
+                                <span class="text-slate-500 font-medium">Durasi Kerja</span>
+                                <span id="resDuration" class="col-span-2 font-bold text-slate-800">: -</span>
+
+                                <span class="text-slate-500 font-medium">Status KKM (75)</span>
+                                <span id="resStatus" class="col-span-2 font-bold">: -</span>
+                            </div>
+                        </div>
+
+                        <!-- Kartu Skor Akhir -->
+                        <div class="md:col-span-5 flex flex-col items-center justify-center bg-gradient-to-br from-sky-50 to-indigo-50 rounded-2xl p-6 border border-sky-200 text-center">
+                            <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Nilai Akhir Anda</span>
+                            <div id="resScore" class="text-5xl font-black text-[#0A2540] my-1">0</div>
+                            <div class="flex items-center justify-center text-xs font-semibold mt-2">
+                                <span id="resAnsweredSummary" class="px-3 py-1 rounded-full bg-sky-100 text-sky-900 border border-sky-200">Soal Terjawab: 0 / 40</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pemberitahuan Kerahasiaan Kunci Jawaban (Khusus Siswa) -->
+                    <div id="studentSecurityNotice" class="mt-6 bg-amber-50 border border-amber-200 rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                        <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <div class="text-xs sm:text-sm text-amber-900 space-y-1">
+                            <p class="font-bold">Bukti Selesai LATIHAN SOAL PJOK </p>
+                            <p class="text-amber-800 leading-relaxed">
+                                Jawaban Anda telah berhasil direkam oleh sistem. Demi menjaga kerahasiaan dan integritas pelaksanaan asesmen, <strong>kunci jawaban serta rincian pembahasan soal disembunyikan</strong> dari layar peserta. Silakan cetak atau simpan halaman ini sebagai bukti telah menyelesaikan Mmengerjakan latihan soal pjok.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kunci Jawaban Lengkap 40 Soal (Hanya Tampil di Mode Guru) -->
+            <div id="teacherReviewSection" class="hidden bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden print-shadow-none">
+                <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <h3 class="text-lg font-bold text-[#0A2540]">Daftar Soal & Kunci Jawaban Resmi LATSOL Ganjil (40 Nomor)</h3>
+                        <p class="text-xs text-slate-500">Tampilan khusus Mode Guru SMP Hang Tuah 1 Surabaya.</p>
+                    </div>
+                </div>
+
+                <div id="reviewContainer" class="divide-y divide-slate-200">
+                    <!-- Daftar kunci jawaban di-render via JS khusus Mode Guru -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500 no-print mt-auto">
+        <p>© 2026 Yayasan Hang Tuah Cabang Surabaya • SMP Hang Tuah 1 Surabaya • LATSOL Ganjil PJOK Kelas IX</p>
+    </footer>
+
+    <!-- ==================== CUSTOM MODALS (Pengganti alert/confirm) ==================== -->
+
+    <!-- 1. Modal Peringatan / Notifikasi -->
+    <div id="alertModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
+            <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                    </svg>
+                </div>
+                <h3 id="alertModalTitle" class="text-lg font-bold text-slate-900">Perhatian</h3>
+            </div>
+            <p id="alertModalMessage" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+            <div class="flex justify-end">
+                <button type="button" onclick="closeModal('alertModal')"
+                    class="px-5 py-2.5 rounded-xl bg-[#0A2540] hover:bg-sky-800 text-white font-semibold text-sm transition">
+                    Mengerti
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Modal Konfirmasi Selesai -->
+    <div id="confirmModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
+            <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">Konfirmasi Selesai</h3>
+            </div>
+            <p id="confirmModalSummary" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+            <div class="flex items-center justify-end gap-3">
+                <button type="button" onclick="closeModal('confirmModal')"
+                    class="px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-100 text-slate-700 font-semibold text-sm transition">
+                    Kembali Mengerjakan
+                </button>
+                <button type="button" onclick="finishExam(false)"
+                    class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow transition">
+                    Ya, Kumpulkan Sekarang
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Modal PIN Mode Guru -->
+    <div id="teacherPinModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-slate-200">
+            <h3 class="text-lg font-bold text-[#0A2540] mb-1">Akses Mode Guru</h3>
+            <p class="text-xs text-slate-500 mb-4">Masukkan PIN khusus Guru untuk mengakses daftar soal beserta kunci jawaban resmi.</p>
+            <input type="password" id="teacherPinInput" maxlength="8" placeholder="Masukkan PIN..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 outline-none text-center text-lg font-mono tracking-widest mb-2">
+            <p id="pinErrorMsg" class="text-xs text-rose-600 font-medium hidden mb-3">PIN salah! Silakan coba lagi.</p>
+            <div class="flex items-center justify-end gap-2 mt-4">
+                <button type="button" onclick="closeModal('teacherPinModal')"
+                    class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-600 hover:bg-slate-100 text-sm font-semibold">
+                    Batal
+                </button>
+                <button type="button" onclick="verifyTeacherPin()"
+                    class="px-5 py-2.5 rounded-xl bg-[#0A2540] hover:bg-sky-800 text-white text-sm font-bold">
+                    Buka Kunci
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // ==================== DATA 40 SOAL LENGKAP LATSOL PJOK KELAS IX ====================
+        const QUESTIONS = [
+            // ================= I. PILIHAN GANDA (1 - 8) =================
+            {
+                id: 1,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 1)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Dalam permainan sepak bola, bagian kaki yang paling sering digunakan untuk mengoper bola jarak pendek secara akurat dan terkontrol adalah...',
+                options: [
+                    { key: 'A', text: 'Kaki bagian dalam' },
+                    { key: 'B', text: 'Punggung kaki bagian luar' },
+                    { key: 'C', text: 'Ujung jari kaki' },
+                    { key: 'D', text: 'Tumit kaki' }
+                ],
+                answer: 'A'
+            },
+            {
+                id: 2,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 2)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Pola penyerangan dalam sepak bola yang dilakukan dengan gerakan cepat dari lini pertahanan langsung menuju area pertahanan lawan tanpa banyak umpan pendek disebut...',
+                options: [
+                    { key: 'A', text: 'Possession football' },
+                    { key: 'B', text: 'Serangan balik cepat (counter attack)' },
+                    { key: 'C', text: 'Zonal marking' },
+                    { key: 'D', text: 'Offside trap' }
+                ],
+                answer: 'B'
+            },
+            {
+                id: 3,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 3)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Dalam permainan bola voli, teknik mengoper bola yang dilakukan menggunakan dua tangan yang saling bertautan atau dirapatkan dan diayunkan dari bawah disebut...',
+                options: [
+                    { key: 'A', text: 'Passing atas' },
+                    { key: 'B', text: 'Passing bawah' },
+                    { key: 'C', text: 'Service atas' },
+                    { key: 'D', text: 'Block' }
+                ],
+                answer: 'B'
+            },
+            {
+                id: 4,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 4)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Posisi pemain bola voli yang bertugas utama mengatur arah serangan dan mengumpan bola kepada penyerang (spiker) disebut...',
+                options: [
+                    { key: 'A', text: 'Libero' },
+                    { key: 'B', text: 'Tosser / Setter' },
+                    { key: 'C', text: 'Server' },
+                    { key: 'D', text: 'Blocker' }
+                ],
+                answer: 'B'
+            },
+            {
+                id: 5,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 5)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Dalam bela diri taekwondo, istilah untuk kuda-kuda atau sikap berdiri yang kokoh sebagai dasar tumpuan gerak tangan dan kaki disebut...',
+                options: [
+                    { key: 'A', text: 'Chagi' },
+                    { key: 'B', text: 'Makki' },
+                    { key: 'C', text: 'Seogi' },
+                    { key: 'D', text: 'Jireugi' }
+                ],
+                answer: 'C'
+            },
+            {
+                id: 6,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 6)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Tendangan lurus ke depan dalam taekwondo yang menggunakan punggung kaki atau telapak kaki bagian depan (apchuk) untuk menyerang sasaran di depan tubuh disebut...',
+                options: [
+                    { key: 'A', text: 'Dollyo chagi' },
+                    { key: 'B', text: 'Ap chagi' },
+                    { key: 'C', text: 'Yop chagi' },
+                    { key: 'D', text: 'Dwit chagi' }
+                ],
+                answer: 'B'
+            },
+            {
+                id: 7,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 7)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Istilah umum untuk gerakan tangkisan dalam taekwondo yang berfungsi menahan atau mengalihkan serangan lawan disebut...',
+                options: [
+                    { key: 'A', text: 'Makki' },
+                    { key: 'B', text: 'Poomsae' },
+                    { key: 'C', text: 'Kyorugi' },
+                    { key: 'D', text: 'Charyeot' }
+                ],
+                answer: 'A'
+            },
+            {
+                id: 8,
+                type: 'mc',
+                section: 'I. Pilihan Ganda (No. 8)',
+                instruction: 'Pilih 1 jawaban paling benar (A, B, C, atau D)',
+                question: 'Dalam pertandingan sepak bola resmi, pelanggaran yang terjadi di dalam kotak penalti sendiri oleh pemain bertahan dan dihukum dengan tendangan penalti disebut...',
+                options: [
+                    { key: 'A', text: 'Tendangan bebas tidak langsung (indirect free kick)' },
+                    { key: 'B', text: 'Lemparan ke dalam (throw-in)' },
+                    { key: 'C', text: 'Pelanggaran penalti (penalty kick)' },
+                    { key: 'D', text: 'Tendangan gawang (goal kick)' }
+                ],
+                answer: 'C'
+            },
+
+            // ================= II. PILIHAN GANDA KOMPLEKS (9 - 16) =================
+            {
+                id: 9,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 1)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Manakah yang termasuk teknik dasar menghentikan atau mengontrol bola (stopping/controlling) dalam permainan sepak bola?',
+                options: [
+                    { key: 'A', text: 'Menahan bola dengan kaki bagian dalam' },
+                    { key: 'B', text: 'Mengontrol bola dengan dada' },
+                    { key: 'C', text: 'Melakukan sliding tackle dari belakang tanpa menyentuh bola' },
+                    { key: 'D', text: 'Menghentikan bola lambung dengan paha' }
+                ],
+                answer: ['A', 'B', 'D']
+            },
+            {
+                id: 10,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 2)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Faktor-faktor apa saja yang perlu diperhatikan saat menyusun strategi pertahanan zona (zonal defense) dalam sepak bola?',
+                options: [
+                    { key: 'A', text: 'Pembagian tanggung jawab area/ruang lapangan bagi setiap pemain' },
+                    { key: 'B', text: 'Komunikasi dan koordinasi antar lini (belakang, tengah, depan)' },
+                    { key: 'C', text: 'Menutup ruang tembak dan jalur umpan lawan di area yang dijaga' },
+                    { key: 'D', text: 'Membiarkan seluruh pemain berkumpul di satu sisi lapangan tanpa menjaga area lain' }
+                ],
+                answer: ['A', 'B', 'C']
+            },
+            {
+                id: 11,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 3)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Manakah tindakan yang termasuk pelanggaran atau kesalahan dalam permainan bola voli?',
+                options: [
+                    { key: 'A', text: 'Bola menyentuh net saat service dan jatuh di area sendiri' },
+                    { key: 'B', text: 'Satu tim melakukan 4 kali sentuhan bola (selain blok) sebelum menyeberang ke lawan' },
+                    { key: 'C', text: 'Pemain menyentuh bagian atas net secara sengaja saat bola berada di udara dan mengganggu permainan' },
+                    { key: 'D', text: 'Melakukan passing bawah untuk mengarahkan bola ke tosser' }
+                ],
+                answer: ['A', 'B', 'C']
+            },
+            {
+                id: 12,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 4)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Apa saja manfaat melakukan service atas dalam permainan bola voli?',
+                options: [
+                    { key: 'A', text: 'Jalur bola cenderung lebih cepat dan sulit ditebak arahnya oleh penerima' },
+                    { key: 'B', text: 'Dapat diarahkan ke titik lemah atau area kosong di lapangan lawan' },
+                    { key: 'C', text: 'Tidak memerlukan koordinasi tubuh dan ayunan lengan sama sekali' },
+                    { key: 'D', text: 'Mempersulit lawan membangun serangan awal secara rapi' }
+                ],
+                answer: ['A', 'B', 'D']
+            },
+            {
+                id: 13,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 5)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Dalam taekwondo, manakah yang merupakan unsur utama dalam latihan maupun pertandingan?',
+                options: [
+                    { key: 'A', text: 'Poomsae (rangkaian jurus dasar/gerakan baku)' },
+                    { key: 'B', text: 'Kyorugi (pertarungan/tanding)' },
+                    { key: 'C', text: 'Dribbling bola dengan kaki' },
+                    { key: 'D', text: 'Teknik dasar seogi (kuda-kuda), jireugi (pukulan), makki (tangkisan), dan chagi (tendangan)' }
+                ],
+                answer: ['A', 'B', 'D']
+            },
+            {
+                id: 14,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 6)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Prinsip keselamatan dan etika apa saja yang wajib diterapkan saat berlatih taekwondo?',
+                options: [
+                    { key: 'A', text: 'Melakukan pemanasan dan peregangan yang cukup sebelum berlatih' },
+                    { key: 'B', text: 'Menghormati pelatih (sabeom), sesama rekan latihan, dan area matras (dojang)' },
+                    { key: 'C', text: 'Menggunakan pelindung tubuh (body protector, head guard, pelindung kemaluan/tulang kering) saat sparring sesuai aturan' },
+                    { key: 'D', text: 'Menyerang rekan latihan dengan keras tanpa kendali meskipun sedang berlatih teknik dasar' }
+                ],
+                answer: ['A', 'B', 'C']
+            },
+            {
+                id: 15,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 7)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Dalam permainan sepak bola, situasi apa saja yang menuntut kerja sama tim yang solid?',
+                options: [
+                    { key: 'A', text: 'Transisi cepat dari bertahan ke menyerang' },
+                    { key: 'B', text: 'Menjaga jarak antarlini agar tidak mudah ditembus umpan terobosan' },
+                    { key: 'C', text: 'Bermain sendiri tanpa melihat posisi rekan satu tim saat tertekan' },
+                    { key: 'D', text: 'Melakukan pressing bersama untuk merebut kembali penguasaan bola' }
+                ],
+                answer: ['A', 'B', 'D']
+            },
+            {
+                id: 16,
+                type: 'mc_complex',
+                section: 'II. Pilihan Ganda Kompleks (No. 8)',
+                instruction: 'Pilih lebih dari satu jawaban yang benar!',
+                question: 'Manakah pernyataan yang benar mengenai kesamaan prinsip gerak antara bola voli dan sepak bola?',
+                options: [
+                    { key: 'A', text: 'Membutuhkan kelincahan, reaksi cepat, dan koordinasi tubuh' },
+                    { key: 'B', text: 'Memerlukan komunikasi antarpemain untuk menghindari tabrakan atau salah paham' },
+                    { key: 'C', text: 'Menggunakan raket dan kok sebagai alat permainan utama' },
+                    { key: 'D', text: 'Melibatkan pembacaan arah datangnya bola dan pengambilan keputusan cepat' }
+                ],
+                answer: ['A', 'B', 'D']
+            },
+
+            // ================= III. ISIAN SINGKAT (17 - 24) =================
+            {
+                id: 17,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 1)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Tendangan yang dilakukan untuk memulai kembali permainan setelah bola keluar melewati garis gawang akibat sentuhan terakhir pemain tim bertahan disebut ....',
+                answer: 'Tendangan gawang (goal kick)',
+                acceptedAnswers: ['tendangan gawang', 'goal kick', 'tendangan gawang (goal kick)', 'goalkick']
+            },
+            {
+                id: 18,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 2)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Istilah dalam sepak bola ketika seorang penyerang berada di posisi lebih dekat ke garis gawang lawan daripada pemain bertahan terakhir (kecuali kiper) saat bola diumpan kepadanya disebut ....',
+                answer: 'Offside',
+                acceptedAnswers: ['offside', 'off side', 'posisi offside']
+            },
+            {
+                id: 19,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 3)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Pukulan keras dan menukik ke arah lapangan lawan yang umumnya dilakukan dengan melompat di dekat net dalam bola voli disebut ....',
+                answer: 'Smash (spike)',
+                acceptedAnswers: ['smash', 'spike', 'smash (spike)', 'smash / spike', 'smes']
+            },
+            {
+                id: 20,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 4)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Pemain khusus dalam bola voli yang mengenakan seragam berbeda, tidak boleh melakukan attack hit dari atas tinggi net, dan berfokus pada pertahanan/menerima bola disebut ....',
+                answer: 'Libero',
+                acceptedAnswers: ['libero', 'pemain libero']
+            },
+            {
+                id: 21,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 5)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Tempat atau aula latihan taekwondo secara resmi disebut ....',
+                answer: 'Dojang',
+                acceptedAnswers: ['dojang']
+            },
+            {
+                id: 22,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 6)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Serangkaian gerakan jurus baku yang terstruktur dan melawan lawan imajiner dalam taekwondo disebut ....',
+                answer: 'Poomsae',
+                acceptedAnswers: ['poomsae', 'jurus poomsae']
+            },
+            {
+                id: 23,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 7)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Tendangan memutar ke samping/mengayun melingkar dalam taekwondo yang sering menggunakan punggung kaki sebagai perkenaan disebut ....',
+                answer: 'Dollyo chagi',
+                acceptedAnswers: ['dollyo chagi', 'dollyochagi']
+            },
+            {
+                id: 24,
+                type: 'short',
+                section: 'III. Isian Singkat (No. 8)',
+                instruction: 'Ketik jawaban singkat dengan tepat',
+                question: 'Aba-aba atau sikap siap/hormat sebelum memulai atau mengakhiri latihan taekwondo ditandai dengan sikap tegap yang disebut ....',
+                answer: 'Charyeot',
+                acceptedAnswers: ['charyeot', 'charyot', 'sikap charyeot']
+            },
+
+            // ================= IV. BENAR / SALAH BERBASIS PARAGRAF (25 - 32) =================
+            {
+                id: 25,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 1)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 1 (Sepak Bola)',
+                passage: 'Pada menit ke-70 pertandingan, tim biru berhasil merebut bola di daerah pertahanan sendiri. Alih-alih memainkan bola lambat di belakang, gelandang tim biru langsung mengirim umpan terobosan mendatar ke sayap kanan yang berlari kencang menuju kotak penalti lawan, sehingga tercipta peluang emas dalam hitungan detik.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Pola permainan yang dilakukan tim biru menggambarkan transisi cepat ke arah serangan balik (counter attack).', answer: 'Benar' },
+                    { text: 'Umpan terobosan yang akurat membutuhkan ketepatan arah dan kekuatan dorongan bola.', answer: 'Benar' },
+                    { text: 'Dalam sepak bola, pemain hanya boleh mengoper bola ke arah belakang dan tidak boleh mengoper ke depan.', answer: 'Salah' },
+                    { text: 'Kecepatan berlari tanpa bola dan ketepatan waktu lari mendukung keberhasilan serangan cepat.', answer: 'Benar' }
+                ]
+            },
+            {
+                id: 26,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 2)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 2 (Sepak Bola)',
+                passage: 'Saat berlatih bertahan, pelatih membagi lapangan menjadi beberapa zona. Setiap bek dan gelandang bertahan menjaga area yang telah ditentukan serta saling menggeser posisi mengikuti arah pergerakan bola agar tidak ada celah kosong yang berbahaya di depan gawang.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Latihan tersebut menerapkan prinsip pertahanan berbasis area (zonal defense).', answer: 'Benar' },
+                    { text: 'Pergeseran posisi pemain mengikuti arah bola bertujuan mempersempit ruang gerak lawan.', answer: 'Benar' },
+                    { text: 'Komunikasi antarbek dan gelandang tidak diperlukan selama masing-masing diam di tempat.', answer: 'Salah' },
+                    { text: 'Menjaga jarak yang rapat antarpemain bertahan membantu mencegah lawan leluasa melakukan penetrasi.', answer: 'Benar' }
+                ]
+            },
+            {
+                id: 27,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 3)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 3 (Bola Voli)',
+                passage: 'Dalam sebuah rally panjang, bola datang agak rendah ke arah Reno. Reno segera menurunkan posisi pinggul dengan menekuk lutut, merapatkan kedua lengan, lalu mengarahkan bola melambung ke depan net agar Rina sang tosser dapat mengumpankannya kepada spiker untuk di-smash.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Gerakan Reno merendahkan tubuh dan merapatkan lengan merupakan teknik passing bawah.', answer: 'Benar' },
+                    { text: 'Peran Rina sebagai tosser adalah mengatur umpan untuk memudahkan serangan smash.', answer: 'Benar' },
+                    { text: 'Passing bawah yang baik sebaiknya dilakukan dengan mengayunkan lengan secara liar tanpa arah.', answer: 'Salah' },
+                    { text: 'Kerja sama antara penerima bola, tosser, dan spiker sangat menentukan efektivitas serangan.', answer: 'Benar' }
+                ]
+            },
+            {
+                id: 28,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 4)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 4 (Bola Voli)',
+                passage: 'Tim Garuda sedang unggul poin. Saat giliran servis, Budi berdiri di belakang garis servis, melambungkan bola ke atas-depan, lalu memukulnya dengan ayunan lengan dari atas sehingga bola melaju kencang melewati net ke area belakang lawan.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Teknik yang dilakukan Budi merupakan service atas.', answer: 'Benar' },
+                    { text: 'Budi melakukan servis dari posisi yang sah di belakang garis servis.', answer: 'Benar' },
+                    { text: 'Servis yang terarah ke area kosong atau penerima yang kurang siap dapat menyulitkan lawan.', answer: 'Benar' },
+                    { text: 'Jika bola servis menyentuh net lalu masuk ke area lawan secara sah, permainan langsung dihentikan dengan poin untuk lawan.', answer: 'Salah' }
+                ]
+            },
+            {
+                id: 29,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 5)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 5 (Taekwondo)',
+                passage: 'Nadira sedang berlatih poomsae di dojang. Ia memulai dengan posisi kuda-kuda yang stabil, melakukan tangkisan ke arah samping (makki), lalu melangkah maju sambil melancarkan tendangan lurus ke depan (ap chagi) dengan keseimbangan tubuh yang terjaga.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Poomsae merupakan rangkaian gerakan baku yang melatih ketepatan teknik, keseimbangan, dan fokus.', answer: 'Benar' },
+                    { text: 'Kuda-kuda (seogi) yang kokoh membantu menjaga stabilitas tubuh saat menangkis maupun menendang.', answer: 'Benar' },
+                    { text: 'Dalam taekwondo, tendangan ap chagi selalu dilakukan dengan berbaring telentang di matras.', answer: 'Salah' },
+                    { text: 'Menjaga keseimbangan tubuh pada kaki tumpu sangat penting saat melakukan tendangan.', answer: 'Benar' }
+                ]
+            },
+            {
+                id: 30,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 6)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 6 (Taekwondo)',
+                passage: 'Sebelum sesi sparring ringan (kyorugi), pelatih memeriksa perlengkapan pelindung setiap siswa. Siswa yang tidak memakai pelindung diminta melengkapinya terlebih dahulu, dan pelatih mengingatkan agar setiap gerakan tetap terkontrol serta menjunjung tinggi sportivitas.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Penggunaan alat pelindung saat latihan tanding membantu mengurangi risiko cedera.', answer: 'Benar' },
+                    { text: 'Kontrol gerak dan sportivitas merupakan bagian penting dari nilai bela diri taekwondo.', answer: 'Benar' },
+                    { text: 'Mengabaikan aturan keselamatan saat sparring adalah hal yang dianjurkan agar terlihat lebih agresif.', answer: 'Salah' },
+                    { text: 'Kesiapan fisik dan mental sebelum bertanding membantu atlet bergerak lebih waspada dan terarah.', answer: 'Benar' }
+                ]
+            },
+            {
+                id: 31,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 7)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 7 (Sepak Bola & Bola Voli)',
+                passage: 'Dalam pembelajaran PJOK, siswa membandingkan cara mengontrol bola pada sepak bola dan bola voli. Pada sepak bola, siswa menahan bola menggunakan kaki atau dada agar tidak memantul jauh, sedangkan pada bola voli, siswa memantulkan bola menggunakan lengan atau jari agar tetap melayang dan terarah.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Mengontrol bola pada sepak bola bertujuan agar bola mudah dikuasai untuk langkah berikutnya.', answer: 'Benar' },
+                    { text: 'Pada bola voli, bola umumnya dimainkan dengan memantulkannya dan tidak ditahan diam di tangan.', answer: 'Benar' },
+                    { text: 'Kedua cabang olahraga tersebut sama-sama menggunakan bola yang dipantulkan dengan raket.', answer: 'Salah' },
+                    { text: 'Kemampuan membaca arah dan kecepatan bola sangat dibutuhkan dalam kedua permainan.', answer: 'Benar' }
+                ]
+            },
+            {
+                id: 32,
+                type: 'tf_paragraph',
+                section: 'IV. Benar / Salah Paragraf (Soal 8)',
+                instruction: 'Tentukan Benar atau Salah untuk ke-4 pernyataan',
+                passageTitle: 'Soal 8 (Taekwondo & Sepak Bola)',
+                passage: 'Tono memperhatikan bahwa tendangan dalam taekwondo dan tendangan dalam sepak bola sama-sama membutuhkan ayunan tungkai, keseimbangan kaki tumpu, serta koordinasi tubuh. Namun, tujuan, teknik perkenaan, dan aturannya berbeda sesuai karakteristik masing-masing cabang.',
+                question: 'Berdasarkan paragraf di atas, tentukan kebenaran setiap pernyataan berikut:',
+                statements: [
+                    { text: 'Keseimbangan kaki tumpu berperan penting saat melakukan tendangan pada taekwondo maupun sepak bola.', answer: 'Benar' },
+                    { text: 'Tendangan dalam sepak bola bertujuan mengoper, mengarahkan, atau menembakkan bola ke gawang sesuai aturan permainan.', answer: 'Benar' },
+                    { text: 'Tendangan dalam taekwondo merupakan teknik serangan atau bela diri yang diatur dengan kriteria sasaran dan teknik tertentu.', answer: 'Benar' },
+                    { text: 'Dalam pertandingan sepak bola resmi, pemain bebas menendang kepala lawan setinggi mungkin seperti pada taekwondo.', answer: 'Salah' }
+                ]
+            },
+
+            // ================= V. SOAL MENJODOHKAN (33 - 40; Masing-masing 3 Sub-Soal) =================
+            {
+                id: 33,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 1)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (1a, 1b, 1c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '1a', text: 'Bagian kaki yang paling umum digunakan untuk mengoper bola jarak pendek secara akurat dalam sepak bola.', answer: 'C' },
+                    { code: '1b', text: 'Teknik mengoper bola voli menggunakan kedua lengan yang dirapatkan dan diayunkan dari bawah.', answer: 'A' },
+                    { code: '1c', text: 'Istilah sikap berdiri atau kuda-kuda yang kokoh sebagai dasar tumpuan dalam bela diri taekwondo.', answer: 'B' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Passing bawah' },
+                    { key: 'B', text: 'Seogi' },
+                    { key: 'C', text: 'Kaki bagian dalam' },
+                    { key: 'D', text: 'Makki' }
+                ]
+            },
+            {
+                id: 34,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 2)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (2a, 2b, 2c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '2a', text: 'Pola serangan cepat dalam sepak bola dari lini pertahanan menuju area lawan tanpa banyak umpan pendek.', answer: 'B' },
+                    { code: '2b', text: 'Pemain khusus bola voli berseragam berbeda yang berfokus pada pertahanan dan menerima bola.', answer: 'C' },
+                    { code: '2c', text: 'Tendangan lurus ke depan dalam taekwondo menggunakan punggung kaki atau bagian depan telapak kaki (apchuk).', answer: 'A' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Ap chagi' },
+                    { key: 'B', text: 'Counter attack' },
+                    { key: 'C', text: 'Libero' },
+                    { key: 'D', text: 'Tosser' }
+                ]
+            },
+            {
+                id: 35,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 3)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (3a, 3b, 3c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '3a', text: 'Pelanggaran sepak bola ketika penyerang berada lebih dekat ke garis gawang lawan daripada bek terakhir saat diumpan.', answer: 'C' },
+                    { code: '3b', text: 'Pukulan keras dan menukik ke area lawan yang dilakukan dengan melompat di dekat net dalam bola voli.', answer: 'A' },
+                    { code: '3c', text: 'Istilah umum untuk gerakan tangkisan dalam taekwondo guna menahan atau mengalihkan serangan lawan.', answer: 'B' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Smash (spike)' },
+                    { key: 'B', text: 'Makki' },
+                    { key: 'C', text: 'Offside' },
+                    { key: 'D', text: 'Throw-in' }
+                ]
+            },
+            {
+                id: 36,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 4)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (4a, 4b, 4c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '4a', text: 'Tendangan untuk memulai kembali permainan setelah bola keluar melewati garis gawang akibat sentuhan pemain bertahan.', answer: 'B' },
+                    { code: '4b', text: 'Pemain bola voli yang bertugas utama mengatur arah serangan dan mengumpan bola kepada penyerang.', answer: 'C' },
+                    { code: '4c', text: 'Serangkaian gerakan jurus baku yang terstruktur dan melawan lawan imajiner dalam taekwondo.', answer: 'A' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Poomsae' },
+                    { key: 'B', text: 'Tendangan gawang (goal kick)' },
+                    { key: 'C', text: 'Tosser (setter)' },
+                    { key: 'D', text: 'Kyorugi' }
+                ]
+            },
+            {
+                id: 37,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 5)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (5a, 5b, 5c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '5a', text: 'Strategi bertahan sepak bola dengan pembagian tanggung jawab area/ruang lapangan bagi setiap pemain.', answer: 'B' },
+                    { code: '5b', text: 'Upaya membendung serangan lawan di dekat net dengan melompat dan menjulurkan kedua tangan ke atas.', answer: 'C' },
+                    { code: '5c', text: 'Tempat atau aula latihan resmi bela diri taekwondo.', answer: 'A' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Dojang' },
+                    { key: 'B', text: 'Zonal defense' },
+                    { key: 'C', text: 'Block' },
+                    { key: 'D', text: 'Man-to-man marking' }
+                ]
+            },
+            {
+                id: 38,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 6)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (6a, 6b, 6c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '6a', text: 'Teknik menghentikan atau mengontrol bola lambung yang datang setinggi dada dalam sepak bola.', answer: 'B' },
+                    { code: '6b', text: 'Teknik memulai permainan bola voli dari belakang garis dengan memukul bola dari atas kepala.', answer: 'C' },
+                    { code: '6c', text: 'Tendangan memutar ke samping/melingkar dalam taekwondo yang sering memakai punggung kaki sebagai perkenaan.', answer: 'A' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Dollyo chagi' },
+                    { key: 'B', text: 'Mengontrol dengan dada' },
+                    { key: 'C', text: 'Service atas' },
+                    { key: 'D', text: 'Yop chagi' }
+                ]
+            },
+            {
+                id: 39,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 7)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (7a, 7b, 7c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '7a', text: 'Hukuman tendangan langsung dari titik putih di dalam kotak penalti akibat pelanggaran pemain bertahan.', answer: 'B' },
+                    { code: '7b', text: 'Jumlah sentuhan maksimal satu tim dalam bola voli sebelum bola menyeberang ke area lawan (selain blok).', answer: 'C' },
+                    { code: '7c', text: 'Istilah untuk pertandingan atau latihan tarung (sparring) dalam cabang olahraga taekwondo.', answer: 'A' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Kyorugi' },
+                    { key: 'B', text: 'Tendangan penalti (penalty kick)' },
+                    { key: 'C', text: '3 kali' },
+                    { key: 'D', text: 'Charyeot' }
+                ]
+            },
+            {
+                id: 40,
+                type: 'matching_group',
+                section: 'V. Menjodohkan (Nomor 8)',
+                instruction: 'Jodohkan ke-3 pernyataan dengan pasangan yang tepat',
+                question: 'Pasangkan setiap pernyataan berikut (8a, 8b, 8c) dengan istilah yang benar di samping:',
+                subItems: [
+                    { code: '8a', text: 'Gerakan bersama menekan lawan sejak di area pertahanannya untuk merebut kembali penguasaan bola.', answer: 'B' },
+                    { code: '8b', text: 'Teknik mengumpan bola voli dari atas menggunakan ruas-ruas jari yang membentuk cekungan seperti mangkuk.', answer: 'C' },
+                    { code: '8c', text: 'Aba-aba atau sikap berdiri tegap siap/hormat sebelum memulai maupun mengakhiri latihan taekwondo.', answer: 'A' }
+                ],
+                choices: [
+                    { key: 'A', text: 'Charyeot' },
+                    { key: 'B', text: 'Pressing' },
+                    { key: 'C', text: 'Passing atas' },
+                    { key: 'D', text: 'Jireugi' }
+                ]
+            }
+        ];
+
+        // ==================== STATE APLIKASI ====================
+        const EXAM_DURATION_SECONDS = 60 * 60; // 60 Menit
+        const TEACHER_PIN = '1234';
+
+        let state = {
+            student: {
+                name: '',
+                className: '',
+                number: ''
+            },
+            currentIndex: 0,
+            answers: {},
+            doubts: {},
+            remainingSeconds: EXAM_DURATION_SECONDS,
+            timerInterval: null,
+            isTeacherMode: false,
+            reviewResults: []
+        };
+
+        // ==================== FUNGSI MODAL ====================
+        function showAlert(title, message) {
+            document.getElementById('alertModalTitle').textContent = title;
+            document.getElementById('alertModalMessage').textContent = message;
+            const modal = document.getElementById('alertModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openTeacherPinModal() {
+            document.getElementById('teacherPinInput').value = '';
+            document.getElementById('pinErrorMsg').classList.add('hidden');
+            const modal = document.getElementById('teacherPinModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => document.getElementById('teacherPinInput').focus(), 100);
+        }
+
+        document.getElementById('teacherPinInput').addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') verifyTeacherPin();
+        });
+
+        function verifyTeacherPin() {
+            const pin = document.getElementById('teacherPinInput').value.trim();
+            if (pin === TEACHER_PIN) {
+                closeModal('teacherPinModal');
+                enterTeacherMode();
+            } else {
+                document.getElementById('pinErrorMsg').classList.remove('hidden');
+            }
+        }
+
+        // ==================== MULAI & TIMER ====================
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('studentName').value.trim();
+            const className = document.getElementById('studentClass').value;
+            const number = document.getElementById('studentNumber').value.trim();
+
+            if (!name) {
+                showAlert('Data Belum Lengkap', 'Silakan masukkan Nama Lengkap Siswa terlebih dahulu.');
+                return;
+            }
+            if (!className) {
+                showAlert('Data Belum Lengkap', 'Silakan pilih Kelas IX Anda terlebih dahulu.');
+                return;
+            }
+            if (!number || parseInt(number) < 1) {
+                showAlert('Data Belum Lengkap', 'Silakan masukkan Nomor Absen yang valid.');
+                return;
+            }
+
+            state.student = { name, className, number };
+            state.currentIndex = 0;
+            state.answers = {};
+            state.doubts = {};
+            state.remainingSeconds = EXAM_DURATION_SECONDS;
+            state.isTeacherMode = false;
+
+            document.getElementById('headerStudentName').textContent = name;
+            document.getElementById('headerStudentClass').textContent = `${className} • Absen ${number}`;
+            document.getElementById('headerExamStatus').classList.remove('hidden');
+            document.getElementById('headerExamStatus').classList.add('flex');
+
+            document.getElementById('loginView').classList.add('hidden');
+            document.getElementById('resultView').classList.add('hidden');
+            document.getElementById('examView').classList.remove('hidden');
+
+            startTimer();
+            renderQuestion();
+            renderNavigationGrid();
+        });
+
+        function startTimer() {
+            if (state.timerInterval) clearInterval(state.timerInterval);
+            updateTimerDisplay();
+
+            state.timerInterval = setInterval(() => {
+                state.remainingSeconds--;
+                updateTimerDisplay();
+
+                if (state.remainingSeconds <= 0) {
+                    clearInterval(state.timerInterval);
+                    finishExam(true);
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(Math.max(0, state.remainingSeconds) / 60);
+            const secs = Math.max(0, state.remainingSeconds) % 60;
+            const formatted = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+            const timerEl = document.getElementById('timerDisplay');
+            const timerBox = document.getElementById('timerBox');
+
+            timerEl.textContent = formatted;
+
+            if (state.remainingSeconds <= 300) {
+                timerEl.classList.remove('text-amber-300');
+                timerEl.classList.add('text-rose-400');
+                timerBox.classList.add('border-rose-500', 'bg-rose-950/80');
+            } else {
+                timerEl.classList.add('text-amber-300');
+                timerEl.classList.remove('text-rose-400');
+                timerBox.classList.remove('border-rose-500', 'bg-rose-950/80');
+            }
+        }
+
+        // ==================== STATUS KETERJAWABAN SOAL ====================
+        function getQuestionAnswerStatus(q) {
+            const ans = state.answers[q.id];
+            if (ans === undefined || ans === null) return 'empty';
+
+            if (q.type === 'mc') {
+                return typeof ans === 'string' && ans.length > 0 ? 'complete' : 'empty';
+            }
+            if (q.type === 'mc_complex') {
+                if (!Array.isArray(ans) || ans.length === 0) return 'empty';
+                return 'complete';
+            }
+            if (q.type === 'short') {
+                return typeof ans === 'string' && ans.trim().length > 0 ? 'complete' : 'empty';
+            }
+            if (q.type === 'tf_paragraph') {
+                if (!Array.isArray(ans)) return 'empty';
+                const filled = ans.filter(v => v === 'Benar' || v === 'Salah').length;
+                if (filled === 0) return 'empty';
+                return filled === q.statements.length ? 'complete' : 'partial';
+            }
+            if (q.type === 'matching_group') {
+                if (!Array.isArray(ans)) return 'empty';
+                const filled = ans.filter(v => typeof v === 'string' && v.length > 0).length;
+                if (filled === 0) return 'empty';
+                return filled === q.subItems.length ? 'complete' : 'partial';
+            }
+            return 'empty';
+        }
+
+        function isQuestionAnswered(q) {
+            return getQuestionAnswerStatus(q) !== 'empty';
+        }
+
+        // ==================== RENDER SOAL & INTERAKSI ====================
+        function renderQuestion() {
+            const q = QUESTIONS[state.currentIndex];
+            const currentAns = state.answers[q.id];
+
+            document.getElementById('questionNumberBadge').textContent = `Soal No. ${q.id}`;
+            document.getElementById('questionTypeBadge').textContent = q.section;
+            document.getElementById('questionInstructionHint').textContent = q.instruction;
+            document.getElementById('questionText').textContent = q.question;
+
+            // Tampilkan Paragraf jika tipe soal tf_paragraph
+            const passageBox = document.getElementById('questionPassageBox');
+            if (q.type === 'tf_paragraph' && q.passage) {
+                document.getElementById('questionPassageTitle').textContent = q.passageTitle || 'Teks Bacaan';
+                document.getElementById('questionPassageText').textContent = q.passage;
+                passageBox.classList.remove('hidden');
+            } else {
+                passageBox.classList.add('hidden');
+            }
+
+            const answerArea = document.getElementById('answerArea');
+            answerArea.innerHTML = '';
+
+            if (q.type === 'mc') {
+                // I. Pilihan Ganda Tunggal
+                q.options.forEach(opt => {
+                    const isSelected = currentAns === opt.key;
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.onclick = () => {
+                        state.answers[q.id] = opt.key;
+                        renderQuestion();
+                        renderNavigationGrid();
+                    };
+                    btn.className = `w-full text-left p-4 rounded-xl border-2 transition flex items-start gap-3.5 ${
+                        isSelected
+                            ? 'border-sky-600 bg-sky-50/90 shadow-xs'
+                            : 'border-slate-200 hover:border-sky-300 hover:bg-slate-50'
+                    }`;
+                    btn.innerHTML = `
+                        <span class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm flex-shrink-0 transition ${
+                            isSelected ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-700'
+                        }">${opt.key}</span>
+                        <span class="text-sm sm:text-base font-medium text-slate-800 pt-1 leading-snug">${opt.text}</span>
+                    `;
+                    answerArea.appendChild(btn);
+                });
+
+            } else if (q.type === 'mc_complex') {
+                // II. Pilihan Ganda Kompleks
+                const selectedArr = Array.isArray(currentAns) ? currentAns : [];
+
+                const statusBadge = document.createElement('div');
+                statusBadge.className = 'flex items-center justify-between text-xs font-semibold bg-amber-50 border border-amber-200 text-amber-800 px-3.5 py-2 rounded-xl';
+                statusBadge.innerHTML = `
+                    <span>Centang semua opsi pernyataan yang benar (bisa 2 atau 3 pilihan).</span>
+                    <span class="px-2 py-0.5 rounded-md bg-white border border-amber-300 font-bold">Terpilih: ${selectedArr.length} opsi</span>
+                `;
+                answerArea.appendChild(statusBadge);
+
+                q.options.forEach(opt => {
+                    const isChecked = selectedArr.includes(opt.key);
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.onclick = () => {
+                        let updated = [...selectedArr];
+                        if (updated.includes(opt.key)) {
+                            updated = updated.filter(k => k !== opt.key);
+                        } else {
+                            updated.push(opt.key);
+                        }
+                        state.answers[q.id] = updated.sort();
+                        renderQuestion();
+                        renderNavigationGrid();
+                    };
+
+                    btn.className = `w-full text-left p-4 rounded-xl border-2 transition flex items-start gap-3.5 ${
+                        isChecked
+                            ? 'border-sky-600 bg-sky-50/90'
+                            : 'border-slate-200 hover:border-sky-300 hover:bg-slate-50'
+                    }`;
+
+                    btn.innerHTML = `
+                        <span class="w-6 h-6 mt-0.5 rounded-md border-2 flex items-center justify-center flex-shrink-0 transition ${
+                            isChecked ? 'bg-sky-600 border-sky-600 text-white' : 'border-slate-300 bg-white'
+                        }">
+                            ${isChecked ? '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>' : ''}
+                        </span>
+                        <span class="font-bold text-sm text-sky-800 pt-0.5">${opt.key}.</span>
+                        <span class="text-sm sm:text-base font-medium text-slate-800 leading-snug">${opt.text}</span>
+                    `;
+                    answerArea.appendChild(btn);
+                });
+
+            } else if (q.type === 'short') {
+                // III. Isian Singkat
+                const wrapper = document.createElement('div');
+                wrapper.className = 'space-y-2';
+
+                const label = document.createElement('label');
+                label.className = 'block text-sm font-bold text-slate-700';
+                label.textContent = 'Jawaban Singkat Anda:';
+
+                const input = document.createElement('input');
+                input.type = 'text';
+                input.placeholder = 'Ketik jawaban Anda di sini...';
+                input.value = currentAns || '';
+                input.className = 'w-full p-4 rounded-xl border-2 border-slate-300 focus:border-sky-600 focus:ring-4 focus:ring-sky-500/15 outline-none text-base font-semibold text-slate-800 transition';
+                input.oninput = (e) => {
+                    state.answers[q.id] = e.target.value;
+                    renderNavigationGrid();
+                };
+
+                const note = document.createElement('p');
+                note.className = 'text-xs text-slate-500';
+                note.textContent = 'Catatan: Penulisan huruf kapital/kecil tidak memengaruhi penilaian.';
+
+                wrapper.appendChild(label);
+                wrapper.appendChild(input);
+                wrapper.appendChild(note);
+                answerArea.appendChild(wrapper);
+
+            } else if (q.type === 'tf_paragraph') {
+                // IV. Benar / Salah Berbasis Paragraf (4 Pernyataan per Nomor)
+                const ansArr = Array.isArray(currentAns) ? [...currentAns] : [null, null, null, null];
+
+                q.statements.forEach((stmt, sIdx) => {
+                    const chosen = ansArr[sIdx];
+                    const row = document.createElement('div');
+                    row.className = 'p-4 rounded-xl border border-slate-200 bg-slate-50/70 space-y-3';
+
+                    const textDiv = document.createElement('div');
+                    textDiv.className = 'flex items-start gap-2.5 text-sm sm:text-base font-medium text-slate-800';
+                    textDiv.innerHTML = `
+                        <span class="w-6 h-6 rounded-full bg-[#0A2540] text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">${sIdx + 1}</span>
+                        <span class="leading-snug">${stmt.text}</span>
+                    `;
+
+                    const btnGroup = document.createElement('div');
+                    btnGroup.className = 'grid grid-cols-2 gap-2.5 pl-8';
+
+                    ['Benar', 'Salah'].forEach(val => {
+                        const isSelected = chosen === val;
+                        const isTrue = val === 'Benar';
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.onclick = () => {
+                            const updated = Array.isArray(state.answers[q.id]) ? [...state.answers[q.id]] : [null, null, null, null];
+                            updated[sIdx] = val;
+                            state.answers[q.id] = updated;
+                            renderQuestion();
+                            renderNavigationGrid();
+                        };
+
+                        btn.className = `py-2.5 px-3 rounded-xl border-2 text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 ${
+                            isSelected
+                                ? (isTrue ? 'border-emerald-600 bg-emerald-600 text-white shadow-xs' : 'border-rose-600 bg-rose-600 text-white shadow-xs')
+                                : 'border-slate-300 bg-white text-slate-700 hover:bg-slate-100'
+                        }`;
+                        btn.innerHTML = `<span>${isTrue ? '✓' : '✕'}</span><span>${val}</span>`;
+                        btnGroup.appendChild(btn);
+                    });
+
+                    row.appendChild(textDiv);
+                    row.appendChild(btnGroup);
+                    answerArea.appendChild(row);
+                });
+
+            } else if (q.type === 'matching_group') {
+                // V. Menjodohkan (3 Sub-Soal per Nomor)
+                const ansArr = Array.isArray(currentAns) ? [...currentAns] : ['', '', ''];
+
+                const refBox = document.createElement('div');
+                refBox.className = 'bg-sky-50/70 border border-sky-200 rounded-xl p-4 mb-2';
+                refBox.innerHTML = `
+                    <div class="text-xs font-bold uppercase tracking-wider text-sky-800 mb-2">Pilihan Pasangan Jawaban:</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm">
+                        ${q.choices.map(c => `
+                            <div class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-sky-200/80 text-slate-800">
+                                <span class="font-extrabold text-sky-700">${c.key}.</span>
+                                <span class="font-medium">${c.text}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                answerArea.appendChild(refBox);
+
+                q.subItems.forEach((sub, idx) => {
+                    const selectedVal = ansArr[idx] || '';
+                    const card = document.createElement('div');
+                    card.className = 'p-4 rounded-xl border border-slate-200 bg-white space-y-2.5 shadow-2xs';
+
+                    const label = document.createElement('div');
+                    label.className = 'flex items-start gap-2.5 text-sm sm:text-base font-medium text-slate-800';
+                    label.innerHTML = `
+                        <span class="px-2 py-0.5 rounded-md bg-[#0A2540] text-white text-xs font-bold flex-shrink-0 mt-0.5">${sub.code}</span>
+                        <span class="leading-snug">${sub.text}</span>
+                    `;
+
+                    const select = document.createElement('select');
+                    select.className = `w-full p-3 rounded-xl border-2 text-sm font-semibold outline-none transition ${
+                        selectedVal ? 'border-sky-600 bg-sky-50/60 text-sky-950' : 'border-slate-300 bg-slate-50 text-slate-700'
+                    }`;
+                    select.innerHTML = `<option value="">-- Pilih Jawaban untuk ${sub.code} (A - D) --</option>` +
+                        q.choices.map(c =>
+                            `<option value="${c.key}" ${selectedVal === c.key ? 'selected' : ''}>${c.key}. ${c.text}</option>`
+                        ).join('');
+
+                    select.onchange = (e) => {
+                        const updated = Array.isArray(state.answers[q.id]) ? [...state.answers[q.id]] : ['', '', ''];
+                        updated[idx] = e.target.value;
+                        state.answers[q.id] = updated;
+                        renderQuestion();
+                        renderNavigationGrid();
+                    };
+
+                    card.appendChild(label);
+                    card.appendChild(select);
+                    answerArea.appendChild(card);
+                });
+            }
+
+            // Update Tombol Navigasi Bawah
+            document.getElementById('btnPrev').disabled = state.currentIndex === 0;
+
+            const btnNext = document.getElementById('btnNext');
+            if (state.currentIndex === QUESTIONS.length - 1) {
+                btnNext.innerHTML = `
+                    <span>Selesai</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                `;
+                btnNext.classList.remove('bg-sky-600', 'hover:bg-sky-700');
+                btnNext.classList.add('bg-emerald-600', 'hover:bg-emerald-700');
+                btnNext.onclick = () => openFinishConfirmModal();
+            } else {
+                btnNext.innerHTML = `
+                    <span>Selanjutnya</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                `;
+                btnNext.classList.add('bg-sky-600', 'hover:bg-sky-700');
+                btnNext.classList.remove('bg-emerald-600', 'hover:bg-emerald-700');
+                btnNext.onclick = () => nextQuestion();
+            }
+
+            // Update Status Ragu-ragu
+            const isDoubt = !!state.doubts[q.id];
+            const doubtIcon = document.getElementById('doubtCheckboxIcon');
+            if (isDoubt) {
+                doubtIcon.innerHTML = '✓';
+                doubtIcon.classList.add('bg-amber-500', 'text-white', 'font-bold', 'text-xs');
+            } else {
+                doubtIcon.innerHTML = '';
+                doubtIcon.classList.remove('bg-amber-500', 'text-white', 'font-bold', 'text-xs');
+            }
+        }
+
+        function renderNavigationGrid() {
+            const grid = document.getElementById('questionNavGrid');
+            grid.innerHTML = '';
+
+            let answeredTotal = 0;
+
+            QUESTIONS.forEach((q, idx) => {
+                const status = getQuestionAnswerStatus(q);
+                if (status !== 'empty') answeredTotal++;
+
+                const isDoubt = !!state.doubts[q.id];
+                const isActive = idx === state.currentIndex;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = q.id;
+                btn.onclick = () => {
+                    state.currentIndex = idx;
+                    renderQuestion();
+                    renderNavigationGrid();
+                };
+
+                let colorClass = 'bg-slate-100 text-slate-700 border border-slate-300 hover:bg-slate-200';
+                if (isDoubt || status === 'partial') {
+                    colorClass = 'bg-amber-400 text-slate-900 border border-amber-500 font-bold';
+                } else if (status === 'complete') {
+                    colorClass = 'bg-emerald-500 text-white border border-emerald-600 font-bold';
+                }
+
+                if (isActive) {
+                    colorClass += ' ring-2 ring-offset-1 ring-sky-600 !bg-sky-600 !text-white !border-sky-700 font-extrabold';
+                }
+
+                btn.className = `h-9 rounded-lg text-xs transition flex items-center justify-center ${colorClass}`;
+                grid.appendChild(btn);
+            });
+
+            document.getElementById('answeredCounter').textContent = `${answeredTotal} / ${QUESTIONS.length} Terjawab`;
+        }
+
+        function prevQuestion() {
+            if (state.currentIndex > 0) {
+                state.currentIndex--;
+                renderQuestion();
+                renderNavigationGrid();
+            }
+        }
+
+        function nextQuestion() {
+            if (state.currentIndex < QUESTIONS.length - 1) {
+                state.currentIndex++;
+                renderQuestion();
+                renderNavigationGrid();
+            }
+        }
+
+        function toggleDoubt() {
+            const q = QUESTIONS[state.currentIndex];
+            state.doubts[q.id] = !state.doubts[q.id];
+            renderQuestion();
+            renderNavigationGrid();
+        }
+
+        // ==================== KONFIRMASI & PENILAIAN  ====================
+        function openFinishConfirmModal() {
+            const completeCount = QUESTIONS.filter(q => getQuestionAnswerStatus(q) === 'complete').length;
+            const partialCount = QUESTIONS.filter(q => getQuestionAnswerStatus(q) === 'partial').length;
+            const emptyCount = QUESTIONS.filter(q => getQuestionAnswerStatus(q) === 'empty').length;
+            const doubtCount = Object.values(state.doubts).filter(Boolean).length;
+
+            let summary = `Anda telah menjawab lengkap ${completeCount} dari ${QUESTIONS.length} nomor soal.`;
+            if (partialCount > 0) {
+                summary += ` Terdapat ${partialCount} nomor soal yang baru dijawab sebagian.`;
+            }
+            if (emptyCount > 0) {
+                summary += ` Masih terdapat ${emptyCount} nomor soal yang BELUM dijawab.`;
+            }
+            if (doubtCount > 0) {
+                summary += ` Terdapat ${doubtCount} nomor soal yang ditandai ragu-ragu.`;
+            }
+            summary += ` Apakah Anda yakin ingin mengakhiri sekarang?`;
+
+            document.getElementById('confirmModalSummary').textContent = summary;
+            const modal = document.getElementById('confirmModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function evaluateAllQuestions() {
+            let totalPoints = 0; // Maks 100 (40 nomor x 2.5 poin)
+
+            const results = QUESTIONS.map(q => {
+                const userAns = state.answers[q.id];
+                let earnedPoints = 0;
+                let keyDisplay = '';
+
+                if (q.type === 'mc') {
+                    const keyOpt = q.options.find(o => o.key === q.answer);
+                    keyDisplay = `${keyOpt.key}. ${keyOpt.text}`;
+                    if (userAns === q.answer) {
+                        earnedPoints = 2.5;
+                    }
+
+                } else if (q.type === 'mc_complex') {
+                    keyDisplay = q.answer.map(k => {
+                        const o = q.options.find(item => item.key === k);
+                        return `${o.key}. ${o.text}`;
+                    }).join(' | ');
+
+                    if (Array.isArray(userAns) && userAns.length > 0) {
+                        const totalCorrectKeys = q.answer.length;
+                        let rightMatches = 0;
+                        let wrongMatches = 0;
+                        userAns.forEach(k => {
+                            if (q.answer.includes(k)) rightMatches++;
+                            else wrongMatches++;
+                        });
+                        const netCorrect = Math.max(0, rightMatches - wrongMatches);
+                        earnedPoints = (netCorrect / totalCorrectKeys) * 2.5;
+                    }
+
+                } else if (q.type === 'short') {
+                    keyDisplay = q.answer;
+                    if (typeof userAns === 'string' && userAns.trim().length > 0) {
+                        const normalized = userAns.trim().toLowerCase().replace(/\s+/g, ' ');
+                        if (q.acceptedAnswers.includes(normalized)) {
+                            earnedPoints = 2.5;
+                        }
+                    }
+
+                } else if (q.type === 'tf_paragraph') {
+                    keyDisplay = q.statements.map((st, idx) => `${idx + 1}. ${st.answer}`).join('  |  ');
+                    if (Array.isArray(userAns)) {
+                        let correctSub = 0;
+                        q.statements.forEach((st, idx) => {
+                            if (userAns[idx] === st.answer) correctSub++;
+                        });
+                        earnedPoints = (correctSub / q.statements.length) * 2.5;
+                    }
+
+                } else if (q.type === 'matching_group') {
+                    keyDisplay = q.subItems.map(sub => {
+                        const c = q.choices.find(item => item.key === sub.answer);
+                        return `${sub.code}. ${c.key} (${c.text})`;
+                    }).join('  |  ');
+
+                    if (Array.isArray(userAns)) {
+                        let correctSub = 0;
+                        q.subItems.forEach((sub, idx) => {
+                            if (userAns[idx] === sub.answer) correctSub++;
+                        });
+                        earnedPoints = (correctSub / q.subItems.length) * 2.5;
+                    }
+                }
+
+                totalPoints += earnedPoints;
+
+                return {
+                    question: q,
+                    earnedPoints,
+                    keyDisplay
+                };
+            });
+
+            return {
+                finalScore: Math.round(totalPoints * 10) / 10,
+                results
+            };
+        }
+
+        function finishExam(isAutoSubmit = false) {
+            closeModal('confirmModal');
+            if (state.timerInterval) clearInterval(state.timerInterval);
+
+            const evaluation = evaluateAllQuestions();
+            state.reviewResults = evaluation.results;
+
+            const elapsedSeconds = EXAM_DURATION_SECONDS - Math.max(0, state.remainingSeconds);
+            const mins = Math.floor(elapsedSeconds / 60);
+            const secs = elapsedSeconds % 60;
+            const answeredCount = QUESTIONS.filter(q => isQuestionAnswered(q)).length;
+
+            // Tampilkan bukti selesai tanpa membocorkan kunci jawaban
+            document.getElementById('resultModeBadge').textContent = isAutoSubmit
+                ? 'Waktu Habis • Bukti Selesai SAS'
+                : 'Bukti Selesai Sumatif Akhir Semester';
+            document.getElementById('studentSummaryGrid').classList.remove('hidden');
+            document.getElementById('studentSecurityNotice').classList.remove('hidden');
+
+            const teacherReviewEl = document.getElementById('teacherReviewSection');
+            teacherReviewEl.classList.add('hidden');
+            document.getElementById('reviewContainer').innerHTML = '';
+
+            document.getElementById('resName').textContent = `: ${state.student.name}`;
+            document.getElementById('resClassAbsen').textContent = `: ${state.student.className} / Absen ${state.student.number}`;
+            document.getElementById('resDuration').textContent = `: ${mins} menit ${secs} detik`;
+
+            const passed = evaluation.finalScore >= 75;
+            const statusEl = document.getElementById('resStatus');
+            statusEl.textContent = passed ? ': TUNTAS (Lulus KKM)' : ': BELUM TUNTAS (Remedial)';
+            statusEl.className = `col-span-2 font-bold ${passed ? 'text-emerald-600' : 'text-rose-600'}`;
+
+            document.getElementById('resScore').textContent = evaluation.finalScore;
+            document.getElementById('resAnsweredSummary').textContent = `Soal Terjawab: ${answeredCount} / ${QUESTIONS.length}`;
+
+            document.getElementById('headerExamStatus').classList.add('hidden');
+            document.getElementById('headerExamStatus').classList.remove('flex');
+            document.getElementById('examView').classList.add('hidden');
+            document.getElementById('resultView').classList.remove('hidden');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function enterTeacherMode() {
+            state.isTeacherMode = true;
+            const evaluation = evaluateAllQuestions();
+            state.reviewResults = evaluation.results;
+
+            document.getElementById('resultModeBadge').textContent = 'JBL.COM • Kunci Jawaban Resmi';
+            document.getElementById('studentSummaryGrid').classList.add('hidden');
+            document.getElementById('studentSecurityNotice').classList.add('hidden');
+            document.getElementById('teacherReviewSection').classList.remove('hidden');
+
+            document.getElementById('loginView').classList.add('hidden');
+            document.getElementById('examView').classList.add('hidden');
+            document.getElementById('resultView').classList.remove('hidden');
+
+            renderReviewList();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderReviewList() {
+            if (!state.isTeacherMode) return;
+
+            const container = document.getElementById('reviewContainer');
+            container.innerHTML = '';
+
+            state.reviewResults.forEach(item => {
+                const q = item.question;
+                let extraDetail = '';
+
+                if (q.type === 'tf_paragraph') {
+                    extraDetail = `
+                        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs text-slate-600 space-y-1.5">
+                            <p class="italic text-slate-700">"${q.passage}"</p>
+                            <ul class="list-disc pl-4 space-y-0.5 text-slate-700">
+                                ${q.statements.map((s, idx) => `<li><strong>Pernyataan ${idx + 1}:</strong> ${s.text}</li>`).join('')}
+                            </ul>
+                        </div>
+                    `;
+                } else if (q.type === 'matching_group') {
+                    extraDetail = `
+                        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs text-slate-700 space-y-1">
+                            ${q.subItems.map(sub => `<div><strong>${sub.code}.</strong> ${sub.text}</div>`).join('')}
+                        </div>
+                    `;
+                }
+
+                const card = document.createElement('div');
+                card.className = 'p-5 sm:p-6 space-y-3 hover:bg-slate-50/60 transition';
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="font-extrabold text-sm text-[#0A2540]">Nomor ${q.id}</span>
+                            <span class="text-xs font-medium text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded">${q.section}</span>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800">Kunci Jawaban</span>
+                    </div>
+                    <p class="text-sm sm:text-base font-semibold text-slate-800">${q.question}</p>
+                    ${extraDetail}
+                    <div class="pt-1 text-xs sm:text-sm">
+                        <div class="p-3 rounded-xl bg-sky-50/90 border border-sky-200">
+                            <span class="block text-[11px] font-bold uppercase tracking-wider text-sky-700 mb-0.5">Kunci Jawaban Benar:</span>
+                            <span class="font-bold text-[#0A2540]">${item.keyDisplay}</span>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function resetExam() {
+            if (state.timerInterval) clearInterval(state.timerInterval);
+            state.answers = {};
+            state.doubts = {};
+            state.currentIndex = 0;
+            state.isTeacherMode = false;
+
+            document.getElementById('resultView').classList.add('hidden');
+            document.getElementById('examView').classList.add('hidden');
+            document.getElementById('headerExamStatus').classList.add('hidden');
+            document.getElementById('headerExamStatus').classList.remove('flex');
+            document.getElementById('loginView').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
